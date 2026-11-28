@@ -250,6 +250,11 @@ endorsed by, or operated by NASA.
 
 </div>
 
+## Sources and Attribution
+
+See [Sources and Attribution](ATTRIBUTION.md) for data sources, imagery credits and licensing information.
+
+
 ## Release Status
 
-Documentation and analytics are published. Application files and visual assets are pending redistribution review.
+Project documentation, evaluation results and dependency configuration are available. The complete executable application and visual assets are pending release review.
