@@ -2,6 +2,78 @@
 
 # 🌌 ASTRA AI
 
+<!-- ASTRA-DEPLOYMENT-START -->
+
+## Live Website
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-ASTRA_AI-0ea5e9?style=for-the-badge&logo=vercel)](https://astra-ai-vercel.vercel.app)
+
+**Explore ASTRA AI:** https://astra-ai-vercel.vercel.app
+
+ASTRA AI is an independent machine learning and space exploration project combining asteroid classification, interactive 3D astronomy and NASA astronomical data.
+
+### Interactive Features
+
+- Interactive 3D Solar System.
+- Planetary exploration and cinematic viewing.
+- Searchable database of 43,057 asteroids.
+- Illustrative asteroid-specific 3D reconstructions.
+- Animated Earth close-approach visualization.
+- Deep Universe exploration.
+- AI-powered asteroid hazard classification.
+- Logistic Regression, Decision Tree and Random Forest.
+- Live NASA/JPL close-approach tracking.
+- Model performance and explainable AI dashboards.
+- Responsive desktop and mobile interfaces.
+- Dedicated mobile scrolling and 3D interaction modes.
+
+### Production Architecture
+
+```mermaid
+flowchart TD
+    A[User Browser] --> B[Vercel Frontend]
+    B --> C[Three.js Visualizations]
+    B --> D[ONNX Runtime Web]
+    B --> E[Plotly Analytics]
+    B --> F[Vercel Serverless API]
+    D --> G[Trained ML Models]
+    D --> H[Asteroid Dataset]
+    F --> I[NASA JPL API]
+```
+
+### Technology Stack
+
+| Component | Technology |
+|---|---|
+| Machine Learning | Python, Scikit-learn |
+| Data Processing | Pandas, NumPy |
+| Browser Inference | ONNX Runtime Web |
+| 3D Visualizations | Three.js |
+| Analytics | Plotly |
+| Frontend | HTML, CSS, JavaScript |
+| Live Data | NASA/JPL APIs |
+| Deployment | Vercel |
+| Version Control | GitHub |
+
+### Production Improvements
+
+- Browser-based machine learning inference.
+- Responsive mobile layouts.
+- Corrected planetary camera proportions.
+- Improved asteroid viewing distance.
+- On-demand visualization loading.
+- Cached original-resolution graphical assets.
+- Serverless astronomical data integration.
+
+### Scientific Disclaimer
+
+ASTRA AI is an independent educational and research project, not an official NASA product.
+
+Machine learning classifications are experimental and should not be used for operational planetary defense decisions. Asteroid reconstructions and orbital visualizations are illustrative.
+
+<!-- ASTRA-DEPLOYMENT-END -->
+
+
 ### AI-Powered Asteroid Hazard Classification & Space Exploration
 
 *Exploring Space. Understanding Data. Building Intelligence.*
